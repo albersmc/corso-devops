@@ -1,0 +1,9 @@
+# Playbook di prova: scrive il file ciao.txt nella cartella corrente (non usa Docker).
+# Si esegue con: ansible-playbook docker_esempio.yml
+- hosts: localhost
+  connection: local
+  tasks:
+    - name: Scrive un file
+      ansible.builtin.copy:
+        content: "Ciao dal corso\n"
+        dest: ciao.txt
